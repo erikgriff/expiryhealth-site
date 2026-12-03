@@ -6,3 +6,15 @@ services:
     region: oregon
     buildCommand: ""
     staticPublishPath: ./
+    routes:
+      # Clerk Frontend API proxy: the Clerk dashboard only accepts a proxy
+      # URL under the primary domain, so https://expiryhealth.com/__clerk
+      # must reach the app server's /__clerk proxy route. Render rewrites
+      # proxy the request (browser stays on expiryhealth.com) and the
+      # wildcard carries the path through to the app server.
+      - type: rewrite
+        source: /__clerk
+        destination: https://app.expiryhealth.com/__clerk
+      - type: rewrite
+        source: /__clerk/*
+        destination: https://app.expiryhealth.com/__clerk/*
