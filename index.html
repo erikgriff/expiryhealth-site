@@ -21,7 +21,7 @@
 <style>
   button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
   :root{
-    --navy:#0F2340; --navy2:#132E52; --teal:#0E9A8B; --teal-dark:#0B7A6E; --teal-light:#E6F4F1;
+    --navy:#0F2340; --navy2:#132E52; --teal:#0E9A8B; --teal-dark:#0B7A6E; --teal-light:#E6F4F1; --accent:#D97706; --accent-dark:#B45309;
     --bg:#FFFFFF; --bg-soft:#F2F5F7; --ink:#132033; --muted:#5A6B7F; --line:#DCE3EA; --card:#FFFFFF;
     --amber:#B7791F; --amber-bg:#FDF6E3; --red:#B42318; --red-bg:#FEF2F2;
     --radius:14px;
@@ -46,9 +46,9 @@
   .nav nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
   .nav nav a{color:#D7E3F2;text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center;transition:background .2s ease,color .2s ease}
   .nav nav a:hover{background:rgba(255,255,255,.1);color:#fff}
-  .nav nav a.active,.nav nav a[aria-current="true"]{background:var(--teal);color:#fff}
-  .nav .cta{background:var(--teal);color:#fff !important}
-  .nav .cta.active,.nav .cta[aria-current="true"]{background:var(--teal);color:#fff !important}
+  .nav nav a.active,.nav nav a[aria-current="true"]{background:var(--accent);color:#fff}
+  .nav .cta{background:var(--accent);color:#fff !important}
+  .nav .cta.active,.nav .cta[aria-current="true"]{background:var(--accent);color:#fff !important}
   section[id],.hero[id]{scroll-margin-top:84px}
   /* PREVIEW */
   .preview-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
@@ -105,7 +105,7 @@
   .hero p.lead{font-size:18.5px;color:#C4D4E8;max-width:56ch;margin:0 0 24px}
   .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;min-height:48px}
-  .btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal-dark)}
+  .btn-teal{background:var(--accent);color:#fff}.btn-teal:hover{background:var(--accent-dark)}
   .btn-ghost{background:transparent;color:#fff;border-color:#3A5578}.btn-ghost:hover{border-color:#7FE3D4}
   .btn-navy{background:var(--navy);color:#fff}.btn-outline{background:var(--card);color:var(--ink);border-color:var(--line)}
   .hero-facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;padding-top:22px;border-top:1px solid #243A5C}
@@ -238,13 +238,13 @@
   .email-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
   .email-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--teal-dark);font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;white-space:nowrap}
   .email-action:hover{border-color:var(--teal)}
-  .email-action.primary{background:var(--teal);border-color:var(--teal);color:#fff}
-  .email-action.primary:hover{background:var(--teal-dark)}
+  .email-action.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .email-action.primary:hover{background:var(--accent-dark)}
   .email-action.copied{background:var(--teal-light);border-color:var(--teal);color:var(--teal-dark)}
   @media (prefers-color-scheme: dark){ .email-action{color:#3EC9B8} .email-action.primary{color:#fff} .email-action.copied{color:#3EC9B8} }
   .contact-note{font-size:13.5px;color:var(--muted);margin:14px 0 0}
-  .demo-cta{display:block;text-align:center;background:var(--teal);color:#fff;text-decoration:none;border-radius:14px;padding:22px 24px;margin:0 0 18px}
-  .demo-cta:hover{background:var(--teal-dark)}
+  .demo-cta{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;border-radius:14px;padding:22px 24px;margin:0 0 18px}
+  .demo-cta:hover{background:var(--accent-dark)}
   .demo-cta b{display:block;font-size:clamp(24px,4.5vw,34px);line-height:1.15}
   .demo-cta span{display:block;font-size:15px;margin-top:6px;opacity:.92}
   @media (max-width:520px){ .email-actions{flex-direction:column;align-items:stretch} .email-action{width:100%} }
