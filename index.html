@@ -243,6 +243,10 @@
   .email-action.copied{background:var(--teal-light);border-color:var(--teal);color:var(--teal-dark)}
   @media (prefers-color-scheme: dark){ .email-action{color:#3EC9B8} .email-action.primary{color:#fff} .email-action.copied{color:#3EC9B8} }
   .contact-note{font-size:13.5px;color:var(--muted);margin:14px 0 0}
+  .demo-cta{display:block;text-align:center;background:var(--teal);color:#fff;text-decoration:none;border-radius:14px;padding:22px 24px;margin:0 0 18px}
+  .demo-cta:hover{background:var(--teal-dark)}
+  .demo-cta b{display:block;font-size:clamp(24px,4.5vw,34px);line-height:1.15}
+  .demo-cta span{display:block;font-size:15px;margin-top:6px;opacity:.92}
   @media (max-width:520px){ .email-actions{flex-direction:column;align-items:stretch} .email-action{width:100%} }
   footer{background:var(--navy);color:#A9BED8;padding:40px 0;font-size:13.5px}
   footer a{color:#7FE3D4}
@@ -614,13 +618,13 @@
 <!-- CONTACT -->
 <section class="soft" id="contact" style="border-top:1px solid var(--line);padding:40px 0"><div class="wrap">
   <h2 style="font-size:clamp(22px,3vw,28px)">Get in touch</h2>
+  <a class="demo-cta" href="https://calendar.app.google/zaD32jzogARDoMyg6"><b>Book a 20-minute demo &rarr;</b><span>Want to see it in action? Pick a Monday that works for you.</span></a>
   <div class="contact-card">
     <p class="contact-line">If you need any more information, please email <a class="email-link" href="mailto:info@expiryhealth.com?subject=ExpiryHealth%20-%20more%20information" aria-label="Write to info@expiryhealth.com">info@expiryhealth.com</a>.</p>
     <div class="email-actions" aria-label="Ways to email info@expiryhealth.com">
       <a class="email-action primary" href="mailto:info@expiryhealth.com?subject=ExpiryHealth%20-%20more%20information">Write an email</a>
       <button type="button" class="email-action" data-copy-email="info@expiryhealth.com" aria-label="Copy info@expiryhealth.com to your clipboard">Copy address</button>
     </div>
-    <p class="contact-note">Want to see it in action? <a href="https://calendar.app.google/zaD32jzogARDoMyg6">Book a 20-minute demo</a> on a Monday.</p>
   </div>
   <div class="contact-card">
     <p class="contact-line">If you have any problems or issues, please email <a class="email-link" href="mailto:help@expiryhealth.com?subject=ExpiryHealth%20-%20help%20with%20a%20problem" aria-label="Write to help@expiryhealth.com">help@expiryhealth.com</a>.</p>
