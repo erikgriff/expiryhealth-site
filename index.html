@@ -231,6 +231,19 @@
   details{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);margin-bottom:10px}
   summary{padding:16px 18px;font-weight:700;cursor:pointer;font-size:15.5px}
   details div{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+
+  /* FOUNDER BUBBLE */
+  .founder{display:flex;gap:28px;align-items:center;max-width:920px;margin:0 auto}
+  .founder-photo{flex:0 0 220px;width:220px;height:220px;border-radius:50%;object-fit:cover;border:6px solid var(--teal-light);box-shadow:0 16px 40px rgba(15,35,64,.18);transform:rotate(-2deg)}
+  .founder-bubble{position:relative;background:var(--card);border:2px solid var(--line);border-radius:26px;padding:26px 28px;box-shadow:0 14px 36px rgba(15,35,64,.08)}
+  .founder-bubble:before{content:"";position:absolute;left:-14px;top:64px;width:24px;height:24px;background:var(--card);border-left:2px solid var(--line);border-bottom:2px solid var(--line);transform:rotate(45deg);border-bottom-left-radius:6px}
+  .founder-bubble h2{font-size:clamp(24px,3.2vw,32px);margin-bottom:8px}
+  .founder-bubble h2 em{font-style:normal;color:var(--teal-dark)}
+  @media (prefers-color-scheme: dark){ .founder-bubble h2 em{color:#3EC9B8} }
+  .founder-bubble p{margin:0;font-size:16px;color:var(--muted);line-height:1.7}
+  .founder-sign{margin-top:14px !important;font-weight:700;color:var(--ink) !important}
+  .founder-sign span{display:block;font-weight:500;font-size:13.5px;color:var(--muted)}
+  @media (max-width:700px){ .founder{flex-direction:column;text-align:center;gap:20px} .founder-photo{flex-basis:180px;width:180px;height:180px} .founder-bubble:before{left:50%;top:-14px;transform:translateX(-50%) rotate(135deg)} }
   /* CONTACT */
   .contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-top:14px}
   .contact-line{font-size:16.5px;margin:0}
@@ -614,6 +627,20 @@
   <details><summary>Does ExpiryHealth store patient information?</summary><div>No. It tracks items, lots, expiry dates, quantities and locations only, no patient or customer records enter the system.</div></details>
   <details><summary>Does it track live stock levels?</summary><div>No, lots are tracked by expiry, not by live on-hand counts. That is a deliberate scope choice to keep the sweep fast.</div></details>
   <details><summary>What does ExpiryHealth cost?</summary><div>Two plans, locked in, priced per facility: <b>Basic is $35/month per facility</b>, one building, the per-facility warning clock, screenshot import capped at 10 screenshots or inventory lists, and in-app alerts. <b>Plus is $45/month per facility</b>, everything in Basic, plus unlimited screenshots and inventory lists, email alerts, audit report exports and more sites within the building. Inside one facility there is no per-user fee, and both plans start with a free trial.</div></details>
+</div></section>
+
+
+<!-- FOUNDER -->
+<section id="founder" style="padding:48px 0"><div class="wrap">
+  <div class="founder">
+    <img class="founder-photo" src="/erik-founder.jpg" alt="Erik Griffin, founder of ExpiryHealth, smiling outside" width="720" height="720" loading="lazy">
+    <div class="founder-bubble">
+      <div class="kicker">From our founder</div>
+      <h2>Hi, I&rsquo;m <em>Erik</em>.</h2>
+      <p>I am an RN with 15 years of experience, from my first job in skilled nursing to nine years in the operating room and travel nursing before COVID. After putting down roots in central Idaho, I found deeply rewarding work in case management, hospice and palliative care. Today I am Lead RN for the busiest family medicine clinic in the state, bringing a well-rounded career full circle to the community I call home. I built ExpiryHealth because I did the monthly expiration check by hand for years, and I knew there had to be a better way.</p>
+      <p class="founder-sign">Erik Griffin, BSN, RN, AMB-BC<span>Founder, ExpiryHealth</span></p>
+    </div>
+  </div>
 </div></section>
 
 <!-- CONTACT -->
