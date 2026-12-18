@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://expiryhealth.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://www.expiryhealth.com/</loc></url>
+<url><loc>https://www.expiryhealth.com/blog</loc></url>
+<url><loc>https://www.expiryhealth.com/blog/expiration-dates-on-medical-supplies-a-practical-tracking-guide-for-clinics-7c3f0b4c</loc></url>
+<url><loc>https://www.expiryhealth.com/blog/how-often-should-expiration-dates-be-checked-a-clinic-schedule-for-medications-supplies-and-vaccines-e4b40c59</loc></url>
+<url><loc>https://www.expiryhealth.com/contact</loc></url>
+<url><loc>https://www.expiryhealth.com/privacy</loc></url>
+<url><loc>https://www.expiryhealth.com/terms</loc></url>
+<url><loc>https://www.expiryhealth.com/delete-account</loc></url>
 </urlset>
