@@ -7,6 +7,15 @@ services:
     buildCommand: ""
     staticPublishPath: ./
     routes:
+      # Clean page URLs: /terms and /privacy must reach their pages,
+      # not fall back to the homepage. Pages live at /terms/ and
+      # /privacy/ (directory index), so redirect the bare paths.
+      - type: redirect
+        source: /terms
+        destination: /terms/
+      - type: redirect
+        source: /privacy
+        destination: /privacy/
       # Clerk Frontend API proxy: the Clerk dashboard only accepts a proxy
       # URL under the primary domain, so https://expiryhealth.com/__clerk
       # must reach the app server's /__clerk proxy route. Render rewrites
