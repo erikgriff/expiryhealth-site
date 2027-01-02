@@ -162,6 +162,10 @@ main h2.text-2xl{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.08;letter-spac
       $('calc-note').textContent='Enter the total time your team spends on the sweep. It needs to be more than the time you entered for ExpiryHealth.';
     }
   }
+  // /start/ hands its numbers over as ?hours=6&pay=24
+  var q=new URLSearchParams(location.search),qh=parseFloat(q.get('hours')),qp=parseFloat(q.get('pay'));
+  if(qh>0&&qh<=2000){var qm=Math.round(qh*60);$('calc-sweep-h').value=Math.floor(qm/60);$('calc-sweep-m').value=qm%60}
+  if(qp>0&&qp<=500)$('calc-pay').value=qp;
   $('calc-form').addEventListener('input',update);
   $('calc-form').addEventListener('change',update);
   $('calc-form').addEventListener('submit',function(e){e.preventDefault()});
